@@ -24,10 +24,10 @@
 
 # 读者答疑
 
-| 编号 | 二维码 | 平台 | 
-|:----------:|:----------:|:----------:|
-| **1** | <img src="pics/二维码/张荣超老师微信.png" width="200" height="200">  | 微信  |
-| **2** | <img src="pics/二维码/抖音.jpg" width="200" height="200">  | 抖音  |
-| **3** | <img src="pics/二维码/微信视频号.png" width="200" height="200">  | 微信视频号  |
-| **4** | <img src="pics/二维码/B站.png" width="200" height="200">  | B站  |
+| 编号 | 二维码 |
+|:----------:|:----------:|
+| **1** | <img src="pics/二维码/张荣超老师微信.png" width="200" height="200">  <br> 微信  |
+| **2** | <img src="pics/二维码/抖音.jpg" width="200" height="200"> <br> 抖音  |
+| **3** | <img src="pics/二维码/微信视频号.png" width="200" height="200"> <br> 微信视频号  |
+| **4** | <img src="pics/二维码/B站.png" width="200" height="200"> <br> B站  |
 
