@@ -1,6 +1,6 @@
 # 《仓颉编程快速上手》
 
-<img src="pics/图书封面/图书封面.png" width="580">
+<img src="pics/图书封面/图书封面.jpg" width="580">
 
 # 图书战报
 
