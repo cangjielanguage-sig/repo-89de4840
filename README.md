@@ -1,36 +1,21 @@
-# 《仓颉编程快速上手》
-
-<img src="pics/图书封面/图书封面.jpg" width="580">
-
-# 图书战报
-
-<img src="pics/战报/战报.jpg" width="580">
-
-# 图书简介
-
-&emsp;&emsp;本书专门为仓颉编程语言的初学者量身打造，目标是助力读者快速上手仓颉编程语言。
-
-&emsp;&emsp;本书介绍了变量与简单的数据操作、流程控制、函数等基础知识，以及面向对象编程、模式匹配、泛型、扩展等进阶主题，确保读者能全面理解并有效运用仓颉编程语言。书中每个章节均配备了翔实的示例，旨在加深读者对所学内容的理解，并提升应用仓颉编程语言的能力。
-
-&emsp;&emsp;通过学习本书，读者可以快速掌握仓颉语言编程技能，为迈向全场景应用开发高手之路奠定坚实的基础。
-
-# 图书源代码
-
-<a href="图书源代码" target="_blank">**源代码**</a>
-
-# 购买链接
-
-<a href="https://item.jd.com/14200757.html" target="_blank">**京东购买：《仓颉编程快速上手》**</a>
-
-# 大型系列视频课程《图解仓颉编程》（使用仓颉编程语言开发鸿蒙原生应用）
-
-**即将上线，敬请期待~**
-
-# 技术答疑
-
-二维码 |
-|:----------:|
-<img src="pics/二维码/张荣超老师微信.png" width="180"> <br> **微信**  |
-<img src="pics/二维码/抖音.jpg" width="180"> <br> **抖音**  |
-<img src="pics/二维码/微信视频号.png" width="180"> <br> **微信视频号**  |
-<img src="pics/二维码/B站.png" width="180"> <br> **B站**  |
+# 仓颉图书
+<img src="pics/仓颉图书/仓颉图书封面-图解.jpg" width="580"><br>
+<img src="pics/仓颉图书/仓颉图书封面-快速上手.jpg" width="580"><br>
+<img src="pics/仓颉图书/仓颉图书战报.jpg" width="580"><br><br>
+<a href="https://item.jd.com/14670056.html" target="_blank">**图书链接：《图解仓颉编程：基础篇》**</a><br>
+<a href="https://item.jd.com/14670040.html" target="_blank">**图书链接：《图解仓颉编程：高级篇》**</a><br>
+<a href="https://item.jd.com/14200757.html" target="_blank">**图书链接：《仓颉编程快速上手》**</a><br><br>
+# 视频课程（仓颉+鸿蒙）
+**《图解仓颉编程视频课程》从零开始教，以图解和动画的形式，超细致讲解仓颉编程语言，并通过10个典型的鸿蒙应用案例，手把手教你使用仓颉开发鸿蒙应用，助你快速掌握仓颉和鸿蒙的核心开发技能！** <br><br>
+<img src="pics/视频课程/视频课程海报/1-课程封面.jpg" width="580"> <br>
+<img src="pics/视频课程/视频课程海报/2-图表展示.jpg" width="580"> <br>
+<img src="pics/视频课程/视频课程海报/3-案例展示-1.jpg" width="580"> <br>
+<img src="pics/视频课程/视频课程海报/3-案例展示-2.jpg" width="580"> <br>
+<img src="pics/视频课程/视频课程海报/4-课程特色.jpg" width="580"> <br>
+<img src="pics/视频课程/视频课程海报/5-学完收获.jpg" width="580"> <br>
+<img src="pics/视频课程/视频课程海报/6-适用人群.jpg" width="580"> <br>
+<img src="pics/视频课程/视频课程海报/7-常见问题.jpg" width="580"> <br>
+<img src="pics/视频课程/视频课程海报/8-教学团队.jpg" width="580"> <br>
+<img src="pics/视频课程/视频课程海报/9-试听课程.jpg" width="580"> <br><br>
+# 交个朋友
+<img src="pics/交个朋友/张荣超老师微信.png" width="365">

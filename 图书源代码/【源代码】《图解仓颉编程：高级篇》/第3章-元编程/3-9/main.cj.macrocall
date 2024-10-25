@@ -1,0 +1,30 @@
+/*
+ * 作者：刘玥 张荣超
+ * 抖音/微信视频号/微信公众号：九丘教育
+ */
+ 
+import class_decl_macros.GenerateCtor
+
+/* ===== Emitted by MacroCall @GenerateCtor in main.cj:3:1 ===== */
+/* 3.1 */public class Poem {
+/* 3.2 */    var title: String
+/* 3.3 */    var author: String
+/* 3.4 */    public init(title: String, author: String) {
+/* 3.5 */        this.title = title
+/* 3.6 */        this.author = author
+/* 3.7 */    }
+/* 3.8 */    public init(title: String) {
+/* 3.9 */        this.title = title
+/* 3.10 */        this.author = "佚名"
+/* 3.11 */    }
+/* 3.12 */}
+/* 3.13 */
+/* ===== End of the Emit ===== */
+
+main() {
+    let poem1 = Poem("梦游天姥吟留别", "李白")
+    println("作品名：${poem1.title} 作者：${poem1.author}")
+
+    let poem2 = Poem("金缕衣")
+    println("作品名：${poem2.title} 作者：${poem2.author}")
+}
