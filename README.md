@@ -2,9 +2,11 @@
 <img src="pics/仓颉图书/仓颉图书封面-快速上手.jpg" width="580"><br>
 <img src="pics/仓颉图书/仓颉图书封面-图解.jpg" width="580"><br>
 <img src="pics/仓颉图书/仓颉图书战报.jpg" width="580"><br><br>
-<a href="https://item.jd.com/14670056.html" target="_blank">**图书链接：《图解仓颉编程：基础篇》**</a><br>
-<a href="https://item.jd.com/14670040.html" target="_blank">**图书链接：《图解仓颉编程：高级篇》**</a><br>
 <a href="https://item.jd.com/14200757.html" target="_blank">**图书链接：《仓颉编程快速上手》**</a><br><br>
+<a href="https://item.jd.com/14670056.html" target="_blank">
+**图书链接：《图解仓颉编程：基础篇》**</a><br>
+<a href="https://item.jd.com/14670040.html" target="_blank">**图书链接：《图解仓颉编程：高级篇》**</a><br>
+
 # 视频课程（仓颉+鸿蒙）
 **《图解仓颉编程视频课程》从零开始教，以图解和动画的形式，超细致讲解仓颉编程语言，并通过10个典型的鸿蒙应用案例，手把手教你使用仓颉开发鸿蒙应用，助你快速掌握仓颉和鸿蒙的核心开发技能！** <br><br>
 <img src="pics/视频课程/视频课程海报/1-课程封面.jpg" width="580"> <br>
