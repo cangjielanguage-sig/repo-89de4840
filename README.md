@@ -1,7 +1,7 @@
 # 仓颉图书
 <img src="pics/仓颉图书/仓颉图书封面-快速上手.jpg" width="580"><br>
 <img src="pics/仓颉图书/仓颉图书封面-图解.jpg" width="580"><br>
-<img src="pics/仓颉图书/仓颉图书战报.jpg" width="580"><br>
+<img src="pics/仓颉图书/仓颉图书京东战报.jpg" width="580"><br>
 <img src="pics/仓颉图书/仓颉图书-影响力新书奖.jpg" width="580"><br>
 <img src="pics/仓颉图书/仓颉图书-影响力作者奖.jpg" width="580"><br><br>
 <a href="https://item.jd.com/14200757.html" target="_blank">**图书链接：《仓颉编程快速上手》**</a><br>
@@ -22,4 +22,4 @@
 <img src="pics/视频课程/8-2-课程内容.jpg" width="580"> <br><br>
 
 # 交个朋友
-<img src="pics/交个朋友/张荣超老师微信.png" width="365">
+<img src="pics/交个朋友/张荣超老师个人微信.png" width="365">
